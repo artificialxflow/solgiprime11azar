@@ -1,0 +1,8 @@
+{
+  "name": "سلگی پرایم | سامانه عمده‌فروشی طلا",
+  "description": "سامانه جامع معاملات عمده طلا، مدیریت سفارشات، موتور اجرت پلکانی و پیگیری پورسانت بازاریاب‌ها ویژه مجموعه تولیدی طلای سلگی پرایم (solgiprime.ir).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
